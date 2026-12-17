@@ -16,10 +16,10 @@ export default function Menu({ loggedIn, setLoggedIn, setMenuIsOpen }) {
   return (
     <div className={styles.menu}>
       <nav>
-        <Link to="/" onClick={() => setMenuIsOpen(false)}>
+        <Link to="/search" onClick={() => setMenuIsOpen(false)}>
           Search
         </Link>
-        <Link to="/trending" onClick={() => setMenuIsOpen(false)}>
+        <Link to="/" onClick={() => setMenuIsOpen(false)}>
           Trending
         </Link>
         <Link to="/top100" onClick={() => setMenuIsOpen(false)}>

@@ -21,8 +21,8 @@ const router = createBrowserRouter([
     path: "/",
     element: <App />,
     children: [
-      { path: "/", element: <Search /> },
-      { path: "/trending", element: <Trending /> },
+      { path: "/", element: <Trending /> },
+      { path: "/search", element: <Search /> },
       { path: "/top100", element: <Top100 /> },
       { path: "/ratings", element: <Ratings /> },
       { path: "/recommendations", element: <Recommendations /> },
@@ -38,5 +38,5 @@ const router = createBrowserRouter([
 createRoot(document.getElementById("root")).render(
   <StrictMode>
     <RouterProvider router={router} />
-  </StrictMode>
+  </StrictMode>,
 );
